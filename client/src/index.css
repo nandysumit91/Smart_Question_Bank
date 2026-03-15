@@ -1,0 +1,14 @@
+.hide-on-mobile {
+    display: flex;
+  }
+  
+  @media (max-width: 768px) {
+    .hide-on-mobile {
+      display: none !important;
+    }
+  
+    .show-on-mobile {
+      display: flex !important;
+    }
+  }
+  
